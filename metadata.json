@@ -1,0 +1,6 @@
+{
+  "name": "Agenda Escolar Offline",
+  "description": "Gerador offline de agendas escolares semanais (segunda a sexta) com atividades de classe e casa, exportando uma imagem por folha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
